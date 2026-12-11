@@ -53,8 +53,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Naivedhyajain20&show_icons=true&bg_color=0b0b10&title_color=ff1801&text_color=ffffff&icon_color=ff1801&border_color=ff1801&ring_color=ff1801&title=Race+Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naivedhyajain20&layout=compact&bg_color=0b0b10&title_color=ff1801&text_color=ffffff&border_color=ff1801&title=Tyre+Compounds"/>
+<img height="170" src="./profile/stats.svg" alt="Race Stats"/>
+<img height="170" src="./profile/top-langs.svg" alt="Tyre Compounds"/>
 
 <img src="https://streak-stats.demolab.com?user=Naivedhyajain20&background=0B0B10&ring=FF1801&fire=FF1801&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FF1801&sideNums=FF1801&dates=B9B9C4&stroke=FF1801&border=FF1801" alt="GitHub Streak"/>
 
