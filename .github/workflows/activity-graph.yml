@@ -1,0 +1,42 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-graph
+  cancel-in-progress: false
+
+jobs:
+  generate-graph:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: Naivedhyajain20
+          options: "bg_color=0b0b10&color=ff1801&line=ff1801&point=ffffff&area=true&area_color=ff1801&hide_border=true&title_color=ff1801"
+          output_path: profile/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/activity-graph.svg
+          if git diff --cached --quiet; then
+            echo "No changes to graph"
+          else
+            git commit -m "Update Activity Graph"
+            git pull --rebase origin main
+            git push origin main
+          fi
