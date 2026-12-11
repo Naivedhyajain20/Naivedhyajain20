@@ -59,7 +59,7 @@
 <img src="https://streak-stats.demolab.com?user=Naivedhyajain20&background=0B0B10&ring=FF1801&fire=FF1801&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FF1801&sideNums=FF1801&dates=B9B9C4&stroke=FF1801&border=FF1801" alt="GitHub Streak"/>
 
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naivedhyajain20&bg_color=0b0b10&color=ff1801&line=ff1801&point=ffffff&area=true&area_color=ff1801&hide_border=true&title_color=ff1801" width="100%" alt="Activity Graph"/>
+<img src="./profile/activity-graph.svg" width="100%" alt="Activity Graph"/>
 
 
 </div>
