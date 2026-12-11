@@ -1,0 +1,40 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Race Stats
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          options: "username=Naivedhyajain20&show_icons=true&bg_color=0b0b10&title_color=ff1801&text_color=ffffff&icon_color=ff1801&border_color=ff1801&ring_color=ff1801&custom_title=Race%20Stats"
+
+      - name: Generate Tyre Compounds
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          options: "username=Naivedhyajain20&layout=compact&bg_color=0b0b10&title_color=ff1801&text_color=ffffff&border_color=ff1801&custom_title=Tyre%20Compounds"
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          git diff --cached --quiet || git commit -m "Update GitHub stats"
+          git push
