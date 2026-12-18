@@ -47,7 +47,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-0b0b10?style=for-the-badge&logo=vercel&logoColor=ff1801)
 ![VS Code](https://img.shields.io/badge/VS_Code-0b0b10?style=for-the-badge&logo=visualstudiocode&logoColor=ff1801)
 
-</div>
+<!-- </div>
 
 <img src="./sector3.svg" alt="Sector 3 — Race Data" width="100%"/>
 
@@ -62,7 +62,7 @@
 <img src="./profile/activity-graph.svg" width="100%" alt="Activity Graph"/>
 
 
-</div>
+</div> -->
 
 <img src="./header.svg" alt="F1 Animated Header" width="100%"/>
 
