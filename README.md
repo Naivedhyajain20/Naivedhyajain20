@@ -47,7 +47,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-0b0b10?style=for-the-badge&logo=vercel&logoColor=ff1801)
 ![VS Code](https://img.shields.io/badge/VS_Code-0b0b10?style=for-the-badge&logo=visualstudiocode&logoColor=ff1801)
 
-<!-- </div>
+</div>
 
 <img src="./sector3.svg" alt="Sector 3 — Race Data" width="100%"/>
 
@@ -56,13 +56,13 @@
 <img height="170" src="./profile/stats.svg" alt="Race Stats"/>
 <img height="170" src="./profile/top-langs.svg" alt="Tyre Compounds"/>
 
-<img src="https://streak-stats.demolab.com?user=Naivedhyajain20&background=0B0B10&ring=FF1801&fire=FF1801&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FF1801&sideNums=FF1801&dates=B9B9C4&stroke=FF1801&border=FF1801" alt="GitHub Streak"/>
+<!-- <img src="https://streak-stats.demolab.com?user=Naivedhyajain20&background=0B0B10&ring=FF1801&fire=FF1801&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FF1801&sideNums=FF1801&dates=B9B9C4&stroke=FF1801&border=FF1801" alt="GitHub Streak"/> -->
 
 
 <img src="./profile/activity-graph.svg" width="100%" alt="Activity Graph"/>
 
 
-</div> -->
+</div>
 
 <img src="./header.svg" alt="F1 Animated Header" width="100%"/>
 
